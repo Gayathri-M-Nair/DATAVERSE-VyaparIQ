@@ -1,74 +1,86 @@
 # VyaparIQ
+**KLWIC Business Analytics Hackathon**  
+Theme: Empowering MSMEs through Data-Driven Intelligence
 
-Business intelligence for small shops: sales analytics, forecasts, inventory, customer insight, local competitors and an advisor that ties them together.
+## Basic Details
 
-## Run it
+**Team Name:** DATAVERSE
 
-You need Python 3.11 or newer. Open a terminal in this folder.
+**Team Members:**
+- Apoorva Raman - Adi Shankara Institute of Engineering and Technology
+- Gayathri M Nair - Adi Shankara Institute of Engineering and Technology
 
-**Windows**
+**Hosted Project Link (if available):** [Link]
 
+## Project Description
+VyaparIQ is an AI-enabled business intelligence and decision-support prototype for Micro, Small and Medium Enterprises (MSMEs). It brings business performance analytics, sales forecasting, inventory insights and location-based market discovery into one interface, then turns available information into practical recommendations for business owners.
+
+The current working prototype is configured for a small retail/general-store use case. Other industry categories are shown in the interface as planned extensions; their analytics workflows are not yet implemented.
+
+## Problem Statement
+Many MSMEs make decisions about pricing, inventory, sales and local competition using limited records and intuition. They may not have easy access to analytical tools that can summarise business performance, estimate future demand or help them understand the market around their business. This can contribute to excess stock, stock shortages, weak margins and missed local opportunities.
+
+## Proposed Solution
+VyaparIQ combines internal business data with publicly available geographical information to help an MSME owner understand both their own business and part of the local market environment.
+
+The owner can use the included sample sales data or upload a CSV that follows the application's supported data structure, configure business details and location, review the analytics pages, and receive rule-based recommendations. Nearby businesses can be discovered using OpenStreetMap-based services where coverage and network access permit.
+
+The platform distinguishes available data from estimates and sample inputs. It does not claim to know competitors' private sales, costs or profits.
+
+## Key Features
+- Business performance dashboard: Sales, profit, profit margin, order count, average order value and monthly performance visualisations.
+- Sales and profit forecasting: Compares forecasting approaches using historical hold-out periods and displays a forecast with an indicative uncertainty range.
+- Inventory intelligence: Supports user-entered stock levels, reorder thresholds and supplier lead times to identify stock risks and inform replenishment decisions.
+- Customer/segment insights: Summarises the customer segments present in the sales data. Individual-level RFM and retention analysis requires genuine customer identifiers and repeat-purchase history.
+- Local market discovery: Uses location search and OpenStreetMap data to show mapped nearby businesses and explore local business density. OpenStreetMap coverage may omit businesses, especially smaller shops.
+- Business advisor: Provides recommendations using calculated application metrics through built-in rules. An optional Anthropic API key can enable API-powered responses, depending on configuration.
+- CSV upload and data-quality checks: Allows a user to supply their own sales file and review data-quality information. 
+
+## Technical Details
+- **Languages:** Python
+- **Frameworks and Libraries:** Streamlit, Pandas, NumPy, Scikit-learn, Plotly (and the mapping/geocoding libraries included in requirements.txt).
+- **Database and Tools:** CSV files, OpenStreetMap services (Nominatim, Overpass and map tiles), optional Anthropic API integration.
+
+### System Architecture
+<img width="1254" height="1432" alt="image" src="https://github.com/user-attachments/assets/f16cef11-f66f-42ae-9ee0-034daf7d7ffa" />
+
+## Data Analytics and AI
+- **Dataset:** The application currently includes a real sales dataset. In the current bundled sample, products include technology, furniture and office-supply items (for example, desks, monitors and staplers).
+- **Data Analysis:** [How the data is processed and analysed.]
+- **AI and Forecasting:** [Models or methods used and how results were tested.]
+- **Insights and Recommendations:** [Key findings and actionable recommendations generated.]
+
+## Business Impact
+[How does the solution help MSMEs improve decision-making, reduce costs or increase profitability? Briefly explain its feasibility and scalability.]
+
+## Installation and Setup
+
+### Installation
 ```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-streamlit run app.py
+[Installation commands]
 ```
 
-**macOS or Linux**
-
+### Run
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
+[Run commands]
 ```
 
-It opens at http://localhost:8501. Enter a business name, pick a city and open the dashboard.
+[Include any required configuration or sample data instructions. Do not include secrets or API keys.]
 
-## Optional: Claude for the advisor
+## Screenshots
 
-The advisor works without a key, using built-in rules. For free-form conversation, copy `.env.example` to `.env` and set `ANTHROPIC_API_KEY`, or paste a key under **AI settings**. With a key, a summary of your figures and the nearby shop list's totals is sent to Anthropic with each question.
+![Dashboard](screenshots/dashboard.png)
+[Brief description of the dashboard.]
 
-The default model is `claude-opus-5-6`, which needs 30-day data retention on the Anthropic account. Set `VYAPARIQ_MODEL` to use another one.
+![Key Feature](screenshots/feature.png)
+[Brief description of the feature.]
 
-## What is real and what is demonstration
+## Project Demo
+[Demo video link, if available.]
 
-| Data | Source |
-|---|---|
-| Sales, profit, products, segments | Real rows from `data/sales_dataset.csv`, or your upload |
-| Stock levels, lead times | Marked **Sample** until you edit or upload them, then marked **Yours**. Tracked value by value |
-| Competitors | Live OpenStreetMap. If it can't be reached, the last real result for that location, or none. **Fictional** shops appear only if you choose "Demonstration data" |
-| Ratings, prices, reviews | Only what you add yourself. OpenStreetMap has none, and none are invented |
-| Retention, RFM | Off unless your file has a customer ID or name. The bundled dataset has neither |
-| Advisor answers | Marked "Rule-based answer" or "AI answer from Claude". Without a key, no AI is involved |
+## Team Contributions
+- [Member name]: [Contribution]
+- [Member name]: [Contribution]
 
-Sample stock and fictional shops are labelled on screen and never reach the advisor or its recommended actions.
-
-## Before a demo
-
-1. Open **Local market** for your demo location while online. The real result is saved, so it still shows if the connection drops later. The public servers are sometimes busy; press **Try again**.
-2. Enter stock for a few products on **Inventory**, so the advisor can give restocking advice.
-
-## Your own files
-
-- **Sales** (required): Order ID, Order Date, Product, Quantity, Sales, Profit. Optional: Category, Region, Discount, Customer Segment, Customer ID or Customer Name.
-- **Inventory**: product, stock_on_hand, lead_time_days. Optional: on_order, reorder_threshold.
-- **Competitors**: name, offering, lat, lon. Optional: rating, review_count, price_index, review_text, opening_hours, website, delivery.
-
-Uploads and the business profile are saved in `user_data/`. Delete that folder to start again. The app is built for one user on one computer; don't host it publicly as it is.
-
-## Layout
-
-```
-app.py              navigation
-views/              one file per page
-vyapariq/           data, analytics, forecast, inventory, customers, market, facts, advisor
-data/               sales dataset, demo/ holds the sample stock and fictional shops
-tests/              pytest
-docs/ASSESSMENT.md  dataset findings and method choices
-```
-
-Run the tests with `python -m pytest`.
-
-Map data © OpenStreetMap contributors.
+---
+Built at the KLWIC Business Analytics Hackathon.
