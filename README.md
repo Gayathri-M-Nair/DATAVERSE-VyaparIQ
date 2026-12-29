@@ -33,7 +33,7 @@ The platform distinguishes available data from estimates and sample inputs. It d
 - Inventory intelligence: Supports user-entered stock levels, reorder thresholds and supplier lead times to identify stock risks and inform replenishment decisions.
 - Customer/segment insights: Summarises the customer segments present in the sales data. Individual-level RFM and retention analysis requires genuine customer identifiers and repeat-purchase history.
 - Local market discovery: Uses location search and OpenStreetMap data to show mapped nearby businesses and explore local business density. OpenStreetMap coverage may omit businesses, especially smaller shops.
-- Business advisor: Provides recommendations using calculated application metrics through built-in rules. An optional Anthropic API key can enable API-powered responses, depending on configuration.
+- Business advisor: Provides recommendations using calculated application metrics through built-in rules. 
 - CSV upload and data-quality checks: Allows a user to supply their own sales file and review data-quality information. 
 
 ## Technical Details
@@ -45,13 +45,15 @@ The platform distinguishes available data from estimates and sample inputs. It d
 <img width="1254" height="1432" alt="image" src="https://github.com/user-attachments/assets/f16cef11-f66f-42ae-9ee0-034daf7d7ffa" />
 
 ## Data Analytics and AI
-- **Dataset:** The application currently includes a real sales dataset. In the current bundled sample, products include technology, furniture and office-supply items (for example, desks, monitors and staplers).
-- **Data Analysis:** [How the data is processed and analysed.]
-- **AI and Forecasting:** [Models or methods used and how results were tested.]
-- **Insights and Recommendations:** [Key findings and actionable recommendations generated.]
+- **Dataset:**  VyaparIQ utilizes a structured retail transaction dataset comprising 121 records across 10 attributes, covering January to December 2026. The dataset includes transaction details, product categories, quantities sold, sales revenue, profit, discounts, geographical regions and customer segments. The data is processed to ensure consistency, remove duplicate records and prepare it for analytical processing and predictive modelling.
+- **Data Analysis:** A comprehensive data analytics pipeline is developed using Python, Pandas and NumPy to perform data preprocessing, exploratory data analysis and statistical computation. The system analyses sales trends, revenue distribution, profitability, product performance, regional performance and customer-segment behaviour. Advanced aggregation techniques and statistical analysis are used to identify purchasing patterns, evaluate profit margins, examine discount effectiveness and detect unusual transaction patterns. Interactive visualisations are generated using Plotly to present business performance through intuitive dashboards and KPI indicators.
+- **AI and Forecasting:** VyaparIQ integrates machine learning and statistical forecasting techniques using Scikit-learn. Five forecasting approaches are implemented and evaluated: Average Forecasting, Three-Month Moving Average, Last-Month Forecasting, Ridge Regression and Random Forest Regression. A walk-forward validation strategy is employed to evaluate predictive performance using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE) and Weighted Absolute Percentage Error (WAPE). The best-performing method is automatically selected for future sales and product-demand predictions. Additionally, K-Means clustering is implemented to identify distinct order-purchasing patterns. An intelligent Business Advisor combines analytical results with a rule-based recommendation engine, with API integration for conversational business insights.
+- **Insights and Recommendations:** The platform transforms analytical findings into actionable business intelligence. It identifies high-performing products, low-margin transactions, discount-related profitability patterns and emerging sales trends. Demand forecasts are integrated with inventory information to calculate reorder points, safety stock requirements and recommended replenishment quantities based on stock availability and supplier lead times. Customer-segment analysis highlights purchasing behaviour and segment-wise profitability. Location-based market intelligence leverages OpenStreetMap data to identify nearby businesses, evaluate geographical competition density and discover potential market opportunities. The Business Advisor brings these insights together to provide contextual recommendations that support informed decisions, improve operational efficiency and strengthen business profitability.
 
 ## Business Impact
-[How does the solution help MSMEs improve decision-making, reduce costs or increase profitability? Briefly explain its feasibility and scalability.]
+VyaparIQ aims to make basic business intelligence more accessible to MSMEs that may not have dedicated analytics teams. By bringing sales summaries, forecasts, stock-risk indicators and local business discovery together, it can help owners identify questions worth investigating and make more informed operational decisions.
+
+The prototype is designed to be extendable to other MSME sectors. Each additional sector would require its own validated data schema, relevant business metrics and suitable forecasting or optimisation logic.
 
 ## Installation and Setup
 
