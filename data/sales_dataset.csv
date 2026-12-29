@@ -1,0 +1,122 @@
+Order ID,Order Date,Region,Category,Product,Quantity,Sales,Profit,Discount,Customer Segment
+ORD-1001,19-01-2026,West,Technology,Monitor,1,999.9,228,0.05,Consumer
+ORD-1002,13-01-2026,Central,Furniture,Filing Cabinet,1,515.9,98.79,0.2,Consumer
+ORD-1003,11-01-2026,South,Office Supplies,Pen Set,6,1220.03,266.45,0.05,Corporate
+ORD-1004,22-01-2026,East,Technology,Printer,6,4686.34,948.16,0.05,Consumer
+ORD-1005,20-01-2026,West,Furniture,Desk,7,4630.55,689.09,0.1,Consumer
+ORD-1006,09-01-2026,Central,Office Supplies,Paper Pack,7,1122.47,115.09,0.15,Corporate
+ORD-1007,02-01-2026,South,Technology,Monitor,4,3636.96,924,0,Corporate
+ORD-1008,20-01-2026,East,Furniture,Filing Cabinet,7,4318.67,807.68,0.05,Consumer
+ORD-1009,04-01-2026,West,Office Supplies,Pen Set,4,620.13,138.33,0.05,Home Office
+ORD-1010,19-01-2026,Central,Technology,Printer,4,2925.03,361.9,0.15,Home Office
+ORD-1011,20-02-2026,Central,Technology,Keyboard,4,2657.1,598.78,0.05,Corporate
+ORD-1012,19-02-2026,South,Furniture,Office Chair,1,457.94,119.82,0,Corporate
+ORD-1013,17-02-2026,East,Office Supplies,Stapler,4,671.36,114.05,0.15,Consumer
+ORD-1014,21-02-2026,West,Technology,Laptop,1,967.65,198.17,0,Corporate
+ORD-1015,19-02-2026,Central,Furniture,Bookshelf,1,527.11,97.86,0.1,Home Office
+ORD-1016,07-02-2026,South,Office Supplies,Notebook,3,512.46,81.29,0,Corporate
+ORD-1017,21-02-2026,East,Technology,Keyboard,7,5192.26,886.05,0,Home Office
+ORD-1018,24-02-2026,West,Furniture,Office Chair,3,1807.82,408.75,0.1,Corporate
+ORD-1019,10-02-2026,Central,Office Supplies,Stapler,3,351.96,25.2,0.15,Consumer
+ORD-1020,22-02-2026,South,Technology,Laptop,1,735.41,83.86,0.1,Corporate
+ORD-1021,04-03-2026,South,Furniture,Filing Cabinet,7,4097.31,629.28,0.1,Consumer
+ORD-1022,09-03-2026,East,Office Supplies,Pen Set,3,557.38,56.17,0.1,Consumer
+ORD-1023,24-03-2026,West,Technology,Printer,3,2753.44,317.63,0.15,Home Office
+ORD-1024,18-03-2026,Central,Furniture,Desk,7,4138.12,614.04,0.15,Consumer
+ORD-1025,03-03-2026,South,Office Supplies,Paper Pack,1,161.29,16.76,0.15,Home Office
+ORD-1026,01-03-2026,East,Technology,Monitor,3,2370.49,567,0.1,Home Office
+ORD-1027,18-03-2026,West,Furniture,Filing Cabinet,4,2894.4,600.99,0.05,Consumer
+ORD-1028,05-03-2026,Central,Office Supplies,Pen Set,5,872.46,111.23,0,Corporate
+ORD-1029,08-03-2026,South,Technology,Printer,2,1469.2,331.71,0,Home Office
+ORD-1030,15-03-2026,East,Furniture,Desk,2,1351.16,175.57,0.15,Corporate
+ORD-1031,01-04-2026,East,Furniture,Office Chair,3,1817,346.85,0.2,Consumer
+ORD-1032,04-04-2026,West,Office Supplies,Stapler,1,196.59,53.34,0.05,Corporate
+ORD-1033,12-04-2026,Central,Technology,Laptop,4,2993.48,587.38,0.05,Home Office
+ORD-1034,14-04-2026,South,Furniture,Bookshelf,4,3109.6,874.76,0,Consumer
+ORD-1035,14-04-2026,East,Office Supplies,Notebook,3,722.57,123.29,0,Consumer
+ORD-1036,15-04-2026,West,Technology,Keyboard,5,5011.3,523.15,0.1,Home Office
+ORD-1037,06-04-2026,Central,Furniture,Office Chair,7,4512.54,842.79,0,Consumer
+ORD-1038,16-04-2026,South,Office Supplies,Stapler,6,899.12,214.91,,Consumer
+ORD-1039,13-04-2026,East,Technology,Laptop,5,6058.68,800.53,0.05,Corporate
+ORD-1040,03-04-2026,West,Furniture,Bookshelf,1,847.78,222.97,0.05,Home Office
+ORD-1041,22-05-2026,West,Furniture,Desk,6,3351.41,416.81,0.15,Consumer
+ORD-1042,18-05-2026,Central,Office Supplies,Paper Pack,6,837.75,85.45,0.1,Home Office
+ORD-1043,07-05-2026,South,Technology,Monitor,3,1740.27,125.47,0.2,Consumer
+ORD-1044,18-05-2026,East,Furniture,Filing Cabinet,6,3498.25,797.21,0,Home Office
+ORD-1045,05-05-2026,West,Office Supplies,Pen Set,1,204.45,56.72,0.05,Corporate
+ORD-1046,07-05-2026,Central,Technology,Printer,4,2367.8,382.02,0,Consumer
+ORD-1047,17-05-2026,South,Furniture,Desk,1,609.52,149.31,0,Home Office
+ORD-1048,03-05-2026,East,Office Supplies,Paper Pack,5,1161.28,288.9,0,Home Office
+ORD-1049,04-05-2026,West,Technology,Monitor,6,6499.8,1245.13,0,Home Office
+ORD-1050,13-05-2026,Central,Furniture,Filing Cabinet,3,1758.02,482.6,0.05,Consumer
+ORD-1051,23-06-2026,Central,Office Supplies,Stapler,7,1191.19,278.88,0,Home Office
+ORD-1052,04-06-2026,South,Technology,Laptop,1,799.31,234.93,0,Corporate
+ORD-1053,23-06-2026,East,Furniture,Bookshelf,2,1161.23,242.42,0.15,Home Office
+ORD-1054,12-06-2026,West,Office Supplies,Notebook,1,220.13,57.99,0,Consumer
+ORD-1055,13-06-2026,Central,Technology,Keyboard,3,2499.62,483.82,0.1,Consumer
+ORD-1056,24-06-2026,South,Furniture,Office Chair,3,1667.49,366.59,0.05,Home Office
+ORD-1057,11-06-2026,East,Office Supplies,Stapler,2,350.11,89.03,0,Home Office
+ORD-1058,09-06-2026,West,Technology,Laptop,6,4194.46,952.13,0,Consumer
+ORD-1059,20-06-2026,Central,Furniture,Bookshelf,2,890.78,238.97,0.05,Corporate
+ORD-1060,13-06-2026,South,Office Supplies,Notebook,2,277.11,34.16,0.05,Consumer
+ORD-1061,02-07-2026,South,Office Supplies,Paper Pack,5,685.04,155.1,0,Corporate
+ORD-1062,18-07-2026,East,Technology,Monitor,5,4110.48,794.62,0.05,Home Office
+ORD-1063,21-07-2026,West,Furniture,Filing Cabinet,6,3283.97,534.02,0,Consumer
+ORD-1064,01-07-2026,Central,Office Supplies,Pen Set,2,285.6,26.81,0.1,Corporate
+ORD-1065,13-07-2026,South,Technology,Printer,7,6803.2,880.02,0,Corporate
+ORD-1066,06-07-2026,East,Furniture,Desk,7,5695.82,1608.94,0,Home Office
+ORD-1067,20-07-2026,West,Office Supplies,Paper Pack,3,516.28,107.24,0.15,Home Office
+ORD-1068,21-07-2026,Central,Technology,Monitor,1,708.81,169.66,0.1,Corporate
+ORD-1069,10-07-2026,South,Furniture,Filing Cabinet,6,2897.92,319.23,0.1,Corporate
+ORD-1070,13-07-2026,East,Office Supplies,Pen Set,4,663.64,111.92,0.05,Corporate
+ORD-1071,08-08-2026,East,Office Supplies,Notebook,6,1255.84,195.83,0.05,Home Office
+ORD-1072,12-08-2026,West,Technology,Keyboard,7,5259.69,665.9,0.15,Corporate
+ORD-1073,21-08-2026,Central,Furniture,Office Chair,7,4140.44,748.96,0.1,Home Office
+ORD-1074,15-08-2026,South,Office Supplies,Stapler,5,936.31,130.08,0.05,Home Office
+ORD-1075,21-08-2026,East,Technology,Laptop,4,4025.78,552,0,Corporate
+ORD-1076,24-08-2026,West,Furniture,Bookshelf,6,4757.39,688.55,0,Home Office
+ORD-1077,20-08-2026,Central,Office Supplies,Notebook,2,340.2,77.61,0.1,Home Office
+ORD-1078,13-08-2026,South,Technology,Keyboard,7,5788.94,692.41,0.05,Corporate
+ORD-1079,05-08-2026,East,Furniture,Office Chair,2,1295.19,218.73,0.1,Home Office
+ORD-1080,06-08-2026,West,Office Supplies,Stapler,4,738.75,115.31,0.15,Corporate
+ORD-1081,23-09-2026,West,Technology,Monitor,1,721.63,97.99,0,Corporate
+ORD-1082,18-09-2026,Central,Furniture,Filing Cabinet,5,3081.02,688.06,0.05,Corporate
+ORD-1083,22-09-2026,South,Office Supplies,Pen Set,6,796.42,105.97,0.15,Corporate
+ORD-1084,14-09-2026,East,Technology,Printer,3,2353.03,678.86,0,Corporate
+ORD-1085,10-09-2026,West,Furniture,Desk,6,3608.55,914.79,0.1,Corporate
+ORD-1086,01-09-2026,Central,Office Supplies,Paper Pack,6,885.57,248.04,0.05,Home Office
+ORD-1087,23-09-2026,South,Technology,Monitor,6,5873.98,1378.47,0,Consumer
+ORD-1088,03-09-2026,East,Furniture,Filing Cabinet,1,683.11,59.58,0.1,Corporate
+ORD-1089,20-09-2026,West,Office Supplies,Pen Set,6,1054.97,192.13,0.05,Consumer
+ORD-1090,10-09-2026,Central,Technology,Printer,3,2274.56,198.81,0.15,Home Office
+ORD-1091,22-10-2026,Central,Technology,Keyboard,1,1111.09,135.17,0.05,Corporate
+ORD-1092,17-10-2026,South,Furniture,Office Chair,7,5267.47,533.49,0.1,Home Office
+ORD-1093,01-10-2026,East,Office Supplies,Stapler,7,1483.92,385.55,0,Home Office
+ORD-1094,01-10-2026,West,Technology,Laptop,2,2093.82,154.96,0.15,Consumer
+ORD-1095,02-10-2026,Central,Furniture,Bookshelf,2,1512.31,193.48,0.1,Consumer
+ORD-1096,03-10-2026,South,Office Supplies,Notebook,6,1558.62,447.33,0,Home Office
+ORD-1097,17-10-2026,East,Technology,Keyboard,6,4785.76,496.86,0.15,Consumer
+ORD-1098,03-10-2026,West,Furniture,Office Chair,1,841.89,167.03,0.1,Home Office
+ORD-1099,04-10-2026,Central,Office Supplies,Stapler,4,645.97,86.39,0.1,Consumer
+ORD-1100,02-10-2026,South,Technology,Laptop,5,4502.82,269.31,0.2,Corporate
+ORD-1101,02-11-2026,South,Technology,Printer,1,1001.27,98.79,0.15,Corporate
+ORD-1102,14-11-2026,East,Furniture,Desk,1,1102.16,223.23,0,Home Office
+ORD-1103,16-11-2026,West,Office Supplies,Paper Pack,2,358.19,91.44,0.1,Corporate
+ORD-1104,11-11-2026,Central,Technology,Monitor,3,2972.55,600.04,0.1,Home Office
+ORD-1105,04-11-2026,South,Furniture,Filing Cabinet,2,1332.74,227.03,0.1,Consumer
+ORD-1106,15-11-2026,East,Office Supplies,Pen Set,1,229.41,40.11,0,Corporate
+ORD-1107,15-11-2026,West,Technology,Printer,6,5896.94,935.14,0.1,Home Office
+ORD-1108,08-11-2026,Central,Furniture,Desk,35,20894.63,657.99,0.1,Corporate
+ORD-1109,12-11-2026,South,Office Supplies,Paper Pack,4,935.89,207.62,0,Corporate
+ORD-1110,06-11-2026,East,Technology,Monitor,5,5901.45,837.53,0.1,Home Office
+ORD-1111,14-12-2026,East,Furniture,Office Chair,3,2692.78,450.82,0.05,Home Office
+ORD-1112,21-12-2026,West,Office Supplies,Stapler,4,1039.17,260.61,0.1,Corporate
+ORD-1113,13-12-2026,Central,Technology,Laptop,6,4631.29,1010.68,0.15,Corporate
+ORD-1114,20-12-2026,South,Furniture,Bookshelf,4,2445.27,664.03,0,Consumer
+ORD-1115,07-12-2026,East,Office Supplies,Notebook,1,205.06,32.6,0.05,Consumer
+ORD-1116,10-12-2026,West,Technology,Keyboard,6,7975.69,2186.76,0,Corporate
+ORD-1117,04-12-2026,Central,Furniture,Office Chair,5,2660.72,400.93,0.1,Corporate
+ORD-1118,19-12-2026,South,Office Supplies,Stapler,7,1436.46,152.23,0.2,Home Office
+ORD-1119,17-12-2026,East,Technology,Laptop,2,2478.36,258.82,0.05,Home Office
+ORD-1120,11-12-2026,West,Furniture,Bookshelf,2,1247.73,143.32,0.1,Home Office
+ORD-1015,19-02-2026,Central,Furniture,Bookshelf,1,527.11,97.86,0.1,Home Office

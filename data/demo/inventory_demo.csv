@@ -1,0 +1,15 @@
+# SAMPLE VALUES. Invented so the Inventory page can be demonstrated; the sales dataset has no stock data.
+# The app marks every one as "Sample" and never passes them to the advisor.
+product,stock_on_hand,lead_time_days
+Bookshelf,26,14
+Desk,3,14
+Filing Cabinet,14,14
+Keyboard,9,7
+Laptop,7,10
+Monitor,0,10
+Notebook,34,5
+Office Chair,4,14
+Paper Pack,11,5
+Pen Set,3,5
+Printer,10,10
+Stapler,2,5

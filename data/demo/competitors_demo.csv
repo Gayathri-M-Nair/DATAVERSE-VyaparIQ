@@ -1,0 +1,19 @@
+# DEMONSTRATION DATA. These shops are fictional and only show how the page works.
+# Shown only when chosen on the Local market page; never passed to the advisor.
+name,offering,shop_type,north_m,east_m
+Demo Grocer A,Grocery & general,convenience,180,-120
+Demo Grocer B,Grocery & general,convenience,-260,210
+Demo Grocer C,Grocery & general,general,420,350
+Demo Supermarket D,Grocery & general,supermarket,-640,-480
+Demo Grocer E,Grocery & general,convenience,710,-540
+Demo Grocer F,Grocery & general,convenience,-880,320
+Demo Mart G,Grocery & general,supermarket,1150,620
+Demo Produce H,Fresh produce,greengrocer,240,460
+Demo Produce I,Fresh produce,greengrocer,-520,150
+Demo Produce J,Fresh produce,greengrocer,930,-210
+Demo Bakery K,Bakery & dairy,bakery,-150,-390
+Demo Dairy L,Bakery & dairy,dairy,560,120
+Demo Electronics M,Electronics,mobile_phone,-330,-610
+Demo Electronics N,Electronics,electronics,820,470
+Demo Electronics O,Electronics,computer,-1040,-260
+Demo Furniture P,Furniture,furniture,1290,-380
