@@ -101,7 +101,7 @@ Business advisor showing data-grounded recommendations and its current operating
 
 
 ## Project Demo
-[Demo video link, if available.]
+https://drive.google.com/file/d/1QGbRSoJRceOCNJ4VBVoUBKo42Rsv2460/view?usp=drive_link
 
 ## Team Contributions
 - Apoorva Raman: Business Analytics + AI Integration + Data Analysis
