@@ -81,19 +81,21 @@ Open the local URL printed by Streamlit (normally http://localhost:8501).
 
 ## Screenshots
 
-!Dashboard
+### Dashboard
 <img width="2494" height="1152" alt="image" src="https://github.com/user-attachments/assets/7ad4106e-f125-444b-b57f-4c6bd233138a" />
 Business dashboard showing sales, profit, margin, order metrics and monthly charts.
 
-!Business Location/Setup
+## Key Features
+
+### Business Location/Setup
 <img width="2444" height="1154" alt="image" src="https://github.com/user-attachments/assets/c4d59d2c-fc73-4d87-bb2d-1d2b099f9e01" />
 Local market page showing similar nearby businesses found through public map data.
 
-!Customer Segmentation
+### Customer Segmentation
 <img width="2392" height="1154" alt="image" src="https://github.com/user-attachments/assets/b22d7b45-dc71-4936-99de-cce44ebc494a" />
 Shows insights on which groups buy, how they buy and who comes back.
 
-!Business Advisor
+### Business Advisor
 <img width="2526" height="1150" alt="image" src="https://github.com/user-attachments/assets/b619646b-df25-4a0d-84b9-2a0cbcf62981" />
 Business advisor showing data-grounded recommendations and its current operating mode.
 
