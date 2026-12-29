@@ -56,16 +56,26 @@ The platform distinguishes available data from estimates and sample inputs. It d
 ## Installation and Setup
 
 ### Installation
+Windows PowerShell
 ```bash
-[Installation commands]
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+macOS / Linux
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
 ### Run
 ```bash
-[Run commands]
+streamlit run app.py
 ```
 
-[Include any required configuration or sample data instructions. Do not include secrets or API keys.]
+Open the local URL printed by Streamlit (normally http://localhost:8501).
 
 ## Screenshots
 
